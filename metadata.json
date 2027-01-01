@@ -1,0 +1,6 @@
+{
+  "name": "RZX IA",
+  "description": "Assistente de IA ultrarrápido com streaming, failover automático e motor MCP paralelo de baixa latência.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

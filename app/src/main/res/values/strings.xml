@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">RZX IA</string>
+    <string name="tab_chat">Chat</string>
+    <string name="tab_mcp">MCP</string>
+    <string name="tab_telemetry">Desempenho</string>
+    <string name="chat_input_placeholder">Pergunte algo rápido ao RZX IA...</string>
+    <string name="chat_empty_title">Velocidade Máxima. Latência Mínima.</string>
+    <string name="chat_empty_subtitle">Streaming em tempo real com Gemini otimizado, failover automático e orquestração MCP paralela.</string>
+    <string name="mcp_title">Hub MCP</string>
+    <string name="mcp_sync_all">Sincronizar Tudo</string>
+    <string name="mcp_add_server">Novo Servidor</string>
+    <string name="telemetry_title">Desempenho &amp; Ajustes</string>
+    <string name="send_message">Enviar mensagem</string>
+    <string name="stop_generation">Parar geração</string>
+    <string name="copy_response">Copiar resposta</string>
+    <string name="retry_prompt">Tentar novamente</string>
+    <string name="conversations_history">Histórico de conversas</string>
+    <string name="new_conversation">Nova conversa</string>
+    <string name="close_dialog">Fechar</string>
+</resources>
